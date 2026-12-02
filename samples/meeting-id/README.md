@@ -3,7 +3,7 @@
 Hugo Leleu | Extracted from the AI Meeting & Follow-up Assistant
 
 ## What this shows
-A small, self-contained n8n workflow: Manual Trigger → example meeting notes → Generate Meeting ID. The JavaScript in the final node is unchanged from Hugo's supplied sanitised workflow. The input, wrapper, documentation and checks were prepared with ChatGPT assistance for this application; they are not a new client project.
+A small, self-contained n8n workflow: Manual Trigger → example meeting notes → Generate Meeting ID. The JavaScript in the final node is unchanged from Hugo's supplied sanitised workflow. 
 
 The sample converts the exact meeting-notes string into a repeatable, eight-digit reference and retains the input fields. It rejects missing or whitespace-only notes. No AI service, account connection, credential or paid API is needed.
 
